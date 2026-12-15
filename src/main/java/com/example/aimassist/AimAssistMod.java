@@ -34,7 +34,8 @@ public class AimAssistMod implements ClientModInitializer {
     }
 
     private void tick(Minecraft mc) {
-        if (mc.player == null || mc.level == null || mc.screen != null) return;
+        // Mouse is only grabbed when no menu/screen is open.
+        if (mc.player == null || mc.level == null || !mc.mouseHandler.isMouseGrabbed()) return;
         if (ONLY_WHILE_ATTACKING && !mc.options.keyAttack.isDown()) return;
 
         var player = mc.player;
