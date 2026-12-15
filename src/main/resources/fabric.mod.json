@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "aimassist",
+  "version": "${version}",
+  "name": "Keyboard Aim Assist",
+  "description": "Gently nudges your camera toward nearby mobs while you hold attack. Client-side only.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.aimassist.AimAssistMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2.*",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
